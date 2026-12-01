@@ -52,7 +52,7 @@
 \section*{Summary}
 American controls engineer and PhD graduate specializing in optimal control of nonlinear dynamic systems, with hands-on experience supporting professional motorsport programs.
 
-\vspace{-10.5pt} %spacing
+\vspace{-4pt} %spacing
 
 %%%%%%% education section %%%%%%%
 \section*{Education}
@@ -72,6 +72,9 @@ American controls engineer and PhD graduate specializing in optimal control of n
 \vspace{-9pt}
 \begin{itemize}[itemsep =-4pt]
     \item \textbf{Dissertation:} The Effects of Race Vehicle Setup on Lap-by-Lap Tire Warm-Up Response
+    \begin{itemize}\vspace{-9pt}
+      \item Used Bayesian statistics to correlate setup changes with tire warm-up performance on an IMSA DPi car.
+    \end{itemize}
 \end{itemize}
 
 \vspace{-5pt}
@@ -87,43 +90,107 @@ American controls engineer and PhD graduate specializing in optimal control of n
 %%%%%%% experience section %%%%%%%
 
 \section*{Experience}
-\textbf{Independent Engineering Consultant,} United States \hfill 2019 \textemdash \, present \\
-\vspace{3pt}
-\textit{Provided engineering support to organizations and manufacturers competing in SRO, and IMSA racing.}
-\vspace{-5pt}
-\begin{itemize}
-  \item Optimized race vehicle setup and stability characteristics through telemetry and driver feedback analysis, improving driver confidence and vehicle consistency.
-  \item Used driver-in-the-loop simulation to identify circuit-specific performance limitations and pre-event setup deficiencies, reducing trackside iteration time.
-  \item Analyzed tire thermal behavior and wear characteristics during race events to optimize tire usage strategy and maximize performance consistency.
-\end{itemize}
 
-\textbf{Engineering Intern,} \href{https://www.compcams.com/}{Comp Cams} -- Memphis, TN \hfill Summer 2019 \\
+\textbf{Independent Data \& Race Engineer,} IMSA \hfill 2021 \textemdash \, 2023 \\
 \vspace{-9pt}
 \begin{itemize}
-  \item Solved a common Chrysler engine failure by identifying critical point of defect and redesigning hydraulic valvetrain lifter to allow for free flow of oil.
-  \item Tuned control parameters for vintage Chevrolet engine retrofitted with modern electronic fuel injection by monitoring and adjusting air:fuel ratios and spark timing.
-  \item Provided powertrain consulting for race teams across various motorsport categories from professional drag racing to boat racing.
+  \item Managed telemetry systems and analyzed data on fully instrumented cars using MoTeC i2, Cosworth Pi, WinTax4, and VBOX for Riley Motorsports/Toyota Gazoo Racing LATAM, Ferrari of Long Island, Ferrari of Miami, and Lamborghini of Dallas, supporting up to four cars at once.
+  \item Produced driver performance, vehicle health, and fuel consumption reports and event debrief documentation, and logged driver feedback by lap number and time to support race engineers' setup decisions.
+  \item Coached amateur drivers by syncing VBOX vehicle data with video of the car's path and driver, producing large performance improvements.
+  \item Contributed to a podium at the 2022 Sebring Michelin Pilot Challenge (Toyota Supra GT4) through data analysis, fuel management, and a well-executed pit stop and driver change.
+  \item Race engineered a club-level Ford Mustang to a 6-hour win in Utah through fuel and tire strategy under a two-tire pit stop rule, and a Ferrari 488 Challenge to second place by tuning anti-roll bars and aero balance for driver confidence.
+  \item Used driver-in-the-loop simulation to identify circuit-specific performance limitations and pre-event setup deficiencies, reducing trackside iteration time.
 \end{itemize}
 
-\vspace{-18.5pt} %spacing
+\vspace{-5pt}
+\textbf{Trackside Tire Engineer (Consultant),} Pirelli Motorsport \hfill 2021 \\
+\vspace{-9pt}
+\begin{itemize}
+  \item Monitored tire pressures and temperatures of all competitors for regulatory compliance and tracked series-wide tire mileage in GT World Challenge, Lamborghini Super Trofeo, Ferrari Challenge, and Trans Am.
+  \item Logged and assessed paddock-wide tire failures and helped teams maximize tire performance.
+\end{itemize}
+
+\vspace{-5pt}
+\textbf{Tire Technician \textrightarrow \, Tire Engineer,} Ian Lacy Racing \hfill 2019 \textemdash \, 2022 \\
+\vspace{-9pt}
+\begin{itemize}
+  \item Full-season contracts in SRO GT World Challenge and select IMSA events; won the 2019 championship and finished runner-up in 2020 with the Ford Mustang GT4.
+  \item Moved from tire technician to tire engineer, analyzing tire thermal behavior and wear on the 2021\textendash 2022 Aston Martin Vantage GT3 to optimize tire strategy and consistency.
+\end{itemize}
+
+% \textbf{Engineering Intern,} \href{https://www.compcams.com/}{Comp Cams} -- Memphis, TN \hfill Summer 2019 \\
+% \vspace{-9pt}
+% \begin{itemize}
+%   \item Solved a common Chrysler engine failure by identifying critical point of defect and redesigning hydraulic valvetrain lifter to allow for free flow of oil.
+%   \item Tuned control parameters for vintage Chevrolet engine retrofitted with modern electronic fuel injection by monitoring and adjusting air:fuel ratios and spark timing.
+%   \item Provided powertrain consulting for race teams across various motorsport categories from professional drag racing to boat racing.
+% \end{itemize}
 
 %%%%%%% publications section %%%%%%%
 
 \section*{Publications}
 
-\href{https://doi.org/10.1080/00423114.2026.2674200}{\textbf{Lap time \textemdash \, Driven Optimization of Vehicle Suspension Systems}} (2026). \textit{Vehicle System Dynamics}. 
-\vspace{5pt}
+\href{https://doi.org/10.1080/00423114.2026.2674200}{\textbf{Laptime-Driven Optimisation of Vehicle Suspension Systems}} (2026). \textit{Vehicle System Dynamics}. \\
+\vspace{-9pt}
+\begin{itemize}
+  \item MATLAB optimal control method that outputs both the minimum lap time and the suspension parameters that achieve it.
+  \item Combines a multibody vehicle model, CFD/wind tunnel aero data, empirical tire models, and a 3D model of Sonoma Raceway.
+  \item Outperformed a conventional linear stochastic baseline setup on two contrasting corners and a full lap.
+\end{itemize}
 
-\href{https://doi.org/10.1080/00423114.2025.2471344}{\textbf{An Optimal Control Approach to the Generation of Yaw-Moment Diagrams}} (2025). \textit{Vehicle System Dynamics}. 
+\vspace{8pt}
+\textbf{Laptime-Driven Optimization of Nonlinear Motorsport Dampers} (2026). \textit{IFAC 2026 (conference presentation)}. \\
+\vspace{-9pt}
+\begin{itemize}
+  \item Optimal control lap time optimization of nonlinear dampers for a NASCAR at Darlington Raceway, where the track surface is laterally curved rather than flat.
+  \item Travel sponsored by the South African Council of Automation and Controls.
+\end{itemize}
 
-\vspace{-10.5pt} %spacing
+\vspace{8pt}
+\href{https://doi.org/10.1080/00423114.2025.2471344}{\textbf{An Optimal Control Approach to the Generation of Yaw-Moment Diagrams}} (2025). \textit{Vehicle System Dynamics}. \\
+\vspace{-9pt}
+\begin{itemize}
+  \item Optimal control algorithm for yaw-moment diagrams under braking, acceleration, and cornering.
+  \item Extended to 3D road surfaces with camber and elevation change, including highly-banked ovals.
+  \item Applied to study the handling of a Gen-7 NASCAR car.
+\end{itemize}
+
+\vspace{14pt}
+
+%%%%%%% research projects section %%%%%%%
+
+\section*{Projects}
+
+\textbf{Optimal Control Simulation of Tire Liftoff with Suspension Optimization} (\href{https://github.com/richieleytongt/qc_bumps}{GitHub}) \\
+\vspace{-9pt}
+\begin{itemize}
+  \item Developed a method for tires to leave the road within an optimal control simulation framework.
+  \item Paired with suspension optimization; a sample is publicly available on GitHub.
+\end{itemize}
+
+\vspace{8pt}
+\textbf{Driver-in-the-Loop Simulator Calibration and Correlation} (unpublished) \\
+\vspace{-9pt}
+\begin{itemize}
+  \item Developed an optimal control method to calibrate DiL simulators and correlate them with their real-world counterparts.
+\end{itemize}
+
+\vspace{8pt}
+\textbf{Suspension Kinematics Solver} (Maple) \\
+\vspace{-9pt}
+\begin{itemize}
+  \item Extended and maintained a suspension kinematic solver originally started by a previous student.
+\end{itemize}
+
+\vspace{14pt}
 
 %%%%%%% skills section %%%%%%%
 
 \section*{Skills}
 \textbf{Programming \& Computing:} MATLAB, Julia, Python, Maple, Mathematica, Git, Linux, Excel \\
-% \textbf{Mechanical Design and Simulation:} SOLIDWORKS (certified), CATIA V5, LS-DYNA, STAR-CCM+ \\
-\textbf{Motorsport Telemetry:} MoTeC i2, Cosworth Pi, WinTax4 \\
+\textbf{Simulation \& Analysis:} Optimal control, multibody modeling, lap time simulation, driver-in-the-loop simulation, tire modeling, vehicle dynamics \\
+\textbf{Mechanical Design and Simulation:} SOLIDWORKS (certified), CATIA V5, LS-DYNA, STAR-CCM+ \\
+\textbf{Motorsport Telemetry:} MoTeC i2, Cosworth Pi, WinTax4, VBOX \\
 
 \vspace{-10.5pt} %spacing
 
